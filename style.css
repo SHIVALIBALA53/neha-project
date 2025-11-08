@@ -1,0 +1,1819 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/*header section start*/
+header{
+    background-color: #fff;
+    position: fixed;
+    width: 100%;
+    z-index: 99;
+}
+.logo{
+    width: 75px;
+    margin-bottom: 15px;
+}
+.navbar-nav .nav-item{
+list-style-type: none;
+}
+.navbar-nav .nav-item .nav-link{
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+    font-family: poppins;
+    font-weight: 400;
+    letter-spacing: 4%;
+    line-height: 120%;
+}
+.navbar-nav .nav-item .nav-link:hover{
+    color: #149B4C;
+}
+.navbar button{
+    background-color: #149B4C;
+}
+.header{
+    background-image: url(images/ngo-bg.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 100%;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.header h1{
+    color: #fff;
+    font-family: poppins;
+    font-size: 36px;
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 4%;
+    line-height: 120%;
+    padding-top: 100px;
+}
+.header p{
+    color: #fff;
+    font-family: poppins;
+    font-size: 42px;
+    font-weight: 200;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+/*header section close*/
+/*main section start*/
+.main{
+    background-color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+    bottom: 2px;
+}
+.mainbox{
+    max-width: 900px;
+    display: block;
+    margin: auto;
+    margin-bottom: 60px;
+    position: absolute;
+    right: 20px;
+    top: 700px;
+}
+.bannerline{
+    width: 1px;
+    background-color: #149B4C;
+    height: 100px;
+    align-self: center;
+}
+.box-one{
+    max-width: 350px;
+}
+.box-one h4{
+    color: #149B4C;
+    font-family: poppins;
+    font-size: calc(1.275rem + .3vw);
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 4%;
+    line-height: 120%;
+    padding-top: 20px;
+}
+.box-one p{
+    font-family: poppins;
+    font-size: calc(1rem + .3vw);
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    padding-top: 20px;
+    color: rgb(51, 51, 51);
+}
+/*main section close*/
+/*about section start*/
+.about{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+.about>div{
+    flex-basis: 350px;
+    flex-grow: 1;
+}
+.bannerline1{
+    width: 8px;
+    background-color: #149B4C;
+    height: 50px;
+    align-self: center; 
+}
+.aboutspan{
+    color: #149B4C;
+    font-family: poppins;
+    font-size: calc(1.325rem + .9vw);
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    padding-right: 5px;
+}
+.aboutboxx{
+    display: flex;
+    gap: 20px;
+    margin-top: 250px;
+}
+.about h2{
+    color: #000;
+    font-family: poppins;
+    font-size: calc(1.325rem + .9vw);
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+strong{
+    font-weight: 700;
+}
+.aboutbox p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    margin-top: 20px;
+}
+
+.aboutbox img{
+    max-width: 500px;
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+.about button{
+    color: #fff;
+    background-color: #149B4C;
+    padding: 10px 15px;
+    border: 2px solid #149b4c;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.about button:hover{
+    background-color: #fff;
+    color: #149B4C;
+}
+.about button a{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.about button a:hover{
+    color: #149B4C;
+}
+.aboutboxx h2{
+    font-family: poppins;
+    font-size: calc(1.325rem + .9vw);
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+/*about section close*/
+/*donation section start*/
+.donation{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(images/home-donate-img.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 60px 20px;
+    margin-bottom: 60px;
+}
+.donation h2{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: calc(1.325rem + .9vw);
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.donation span{
+    color: #149B4C;
+}
+.donation p{
+     color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    padding-top: 10px;
+    padding-bottom: 40px;
+}
+.donation button{
+    display: block;
+    margin: auto;
+    color: #fff;
+    background: transparent;
+    padding: 10px 15px;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.donation button:hover{
+    background-color: #149B4C;
+    color: #fff;
+    border: 2px solid #149B4C;
+}
+.donation button a{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.donation button a:hover{
+    color: #fff;
+}
+/*donation section close*/
+/*Expertise section start*/
+.Expertise{
+    display: flex;
+    justify-content: space-between;
+     flex-wrap: wrap;
+    gap: 20px;
+}
+.Expertise-boxx h2{
+    font-family: poppins;
+    font-size: calc(1.325rem + .9vw);
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+.Expertise-boxx{
+    display: flex;
+    gap: 20px;
+}
+.Expertise p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    padding-left: 25px;
+}
+.Expertise button{
+    color: #fff;
+    background: #149B4C;
+    max-width: 150px;
+    height: 45px;
+    padding: 10px;
+    border: 2px solid #149B4C;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.Expertise button:hover{
+    background-color: #fff;
+    color: #149B4C;
+    border: 2px solid #149B4C;
+}
+.Expertise button a{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.Expertise button a:hover{
+    color: #149B4C;
+}
+.Expertise-box1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 20px;
+}
+.Expertise-box4 img{
+    border: none;
+    border-radius: 20px;
+    max-width: 100%;
+}
+.Expertise-box1>div{
+    flex-basis: 350px;
+    flex-grow: 1;
+}
+.Expertise-box3 img{
+    width: 70px;
+    height: 70px;
+}
+.Expertise-box3{
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+.Expertise-box3 h5{
+   font-family: poppins;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149B4C;
+}
+.Expertise-box3 p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+/*Expertise section close*/
+/*Power section start*/
+.power{
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+.power img{
+    max-width: 100%;
+    border-radius: 10px;
+}
+.power>div{
+    flex-basis: 350px;
+    flex-grow: 1;
+}
+.power-boxx{
+    display: flex;
+    gap: 20px;
+}
+.bannerline2{
+    width: 8px;
+    background-color: #149B4C;
+    height: 50px;
+    align-self: top; 
+}
+.power-boxx h2{
+    font-family: poppins;
+    font-size: calc(1.325rem + .9vw);
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    padding-bottom: 10px;
+}
+.power-box p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+.power-box{
+    background-image: url(images/power-img2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/*Power section close*/
+/*our team section start*/
+.our-team p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+.our-team{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+.our-team button{
+    color: #fff;
+    background: #149B4C;
+    max-width: 200px;
+    height: 45px;
+    padding: 10px;
+    border: 2px solid #149B4C;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.our-team button:hover{
+    background-color: #fff;
+    color: #149B4C;
+    border: 2px solid #149B4C;
+}
+.our-team button a{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.our-team button a:hover{
+    color: #149B4C;
+}
+.our-team-box1{
+    padding: 40px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+}
+.our-team-box{
+    margin-top: 40px;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+}
+.our-team-box img{
+    max-width: 200px;
+    border-radius: 50%;
+}
+.our-team-box h5{
+    font-family: poppins;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149B4C;
+    padding-top: 10px;
+}
+.our-team-box p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+/*our team section close*/
+/*Recent Stories section start*/
+.Recent-Stories{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(images/home-donate-img.jpg);
+     background-repeat: no-repeat;
+     background-size: cover;
+     padding: 40px;
+     background-attachment: fixed;
+}
+.Recent-Stories1{
+     display: flex;
+     gap: 20px;
+     justify-content: center;
+}
+.Recent-Stories1 h2{
+     font-family: poppins;
+    font-size: calc(1.325rem + .9vw);
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #333;
+    padding-bottom: 10px;
+}
+.Recent-Stories-box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+.Recent-Stories-box>div{
+    flex-basis: 350px;
+    flex-flow: 1;
+}
+.Recent-Stories-box1{
+    background-color: #149B4C;
+    padding: 20px;
+    border: 2px solid #149B4C;
+    border-radius: 20px;
+    margin-top: 40px;
+}
+.Recent-Stories-box1 h5 a{
+    font-family: poppins;
+    font-size: 1.25rem;
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #fff;
+    padding-top: 10px;
+    text-decoration: none;
+}
+.Recent-Stories-box1 p{
+    font-family: poppins;
+    font-size: 14px;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #fff;
+}
+.Recent-Stories button{
+    color: #fff;
+    background: #149B4C;
+    max-width: 220px;
+    height: 45px;
+    padding: 10px;
+    border: 2px solid #149B4C;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+.Recent-Stories button:hover{
+    background-color: #fff;
+    color: #149B4C;
+    border: 2px solid #149B4C;
+}
+.Recent-Stories button a{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.Recent-Stories button a:hover{
+    color: #149B4C;
+}
+.Recent-btn{
+   justify-content: center;
+   align-items: center;
+   display: flex;
+}
+/*Recent Stories section close*/
+/*General Questions section start*/
+.General-que{
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+.General-boxx{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.General-boxx h2{
+    font-family: poppins;
+    font-size: calc(1.325rem + .9vw);
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    padding-bottom: 10px;
+}
+.one{
+    margin-bottom: 60px;
+}
+.one p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+.bannerline3{
+    width: 8px;
+    background-color: #149B4C;
+    height: 60px;
+    align-self: center; 
+}
+.accordion h2 button:hover{
+    background-color: #149B4C;
+    color: #fff;
+}
+.accordion h2 button{
+    background-color: #fff;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    border: none;
+}
+.accordion{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.accordion .accordion-item{
+    border: 2px solid #000;
+}
+.accordion p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+/*General Questions section close*/
+/*donation2 section start*/
+.donations{
+    background-image: url(images/would-map.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 40px;
+}
+.donation1{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 30px;
+    padding-bottom: 10px;
+}
+.donation1 h2{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: calc(1.325rem + .9vw);
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.donation1 span{
+    color: #149b4c;
+}
+.donation1 p{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    padding-top: 10px;
+    padding-bottom: 40px;
+}
+.donation1 button{
+    display: block;
+    margin-left: auto;
+    color: #fff;
+    background: #149B4C;
+    padding: 10px 15px;
+    border: 2px solid #149B4C;
+    border-radius: 10px;
+    margin-top: 20px;
+    max-width: 250px;
+    max-height: 50px;
+}
+.donation1 button:hover{
+    background-color: #fff;
+    color: #149B4C;
+    border: 2px solid #149B4C;
+}
+.donation1 button a{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.donation1 button a:hover{
+    color: #149B4C;
+}
+/*donation2 section close*/
+/*footer section start*/
+footer{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(images/home-donate-img.jpg);
+     background-repeat: no-repeat;
+     background-size: cover;
+     padding: 40px;
+     background-attachment: fixed;
+}
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+.bannerline4{
+    width: 60px;
+    background-color: #149B4C;
+    padding: 2px;
+    border-radius: 2px;
+}
+.footer-box1 h5{
+    font-family: poppins;
+    font-size: 1.25rem;
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149b4c;
+}
+.footer-box p{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    max-width: 250px;
+    padding-top: 10px;
+}
+.icons span{
+    max-width: 250px;
+}
+.icons{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+.icon-box li{
+    display: flex;
+    gap: 10px;
+    list-style-type: none;
+}
+.icon-box li i{
+    color: #149b4c;
+    margin-top: 2px;
+}
+.icon-box li span{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.icon-box li span:hover{
+    color: #149B4C;
+}
+.list{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+.list li{
+    list-style-type: none;
+}
+.list li a{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.list li a:hover{
+    color: #149B4C;
+}
+.eventlist{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.eventlist img{
+    max-width: 100px;
+    border-radius: 10px;
+}
+.event-list-box{
+    display: flex;
+    gap: 20px;
+}
+.event-box a{
+    text-decoration: none;
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.event-box a:hover{
+    color: #149b4c;
+}
+.event-box small{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: .875em;
+    font-weight: 150;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.event-box small:hover{
+    color: #149b4c;
+}
+footer .line1{
+    background-color: #fff;
+    padding: 1px;
+    max-width: 100%;
+    margin-top: 60px;
+}
+form{
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+form legend{
+    color: #fff;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    margin-bottom: 20px;
+}
+.formbox{
+    border: 2px solid #fff;
+    max-width: fit-content;
+    border-radius: 40px;
+    display: flex;
+    gap: 10px;
+    padding: 4px 3px;
+}
+.formbox input{
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    width: 100%;
+}
+.formbox input:focus{
+    border: none;
+    outline: none;
+}
+.formbox button{
+    border: none;
+    border-radius: 25px;
+    padding: 10px 8px;
+    background-color: #149b4c;
+    color: #fff;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -1px;
+}
+.formbox button:hover{
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    background-color: #149b4c;
+    color: #fff;
+}
+.formbox input:hover{
+    border: none;
+}
+.foot-icons i{
+    color: #fff;
+    background-color: #149b4c;
+    font-size: 1rem;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding-top: 6px;
+}
+.formbox-1 a{
+    text-decoration: none;
+    color: #fff;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.foot-tag{
+    margin-top: 10px;
+}
+.formbox-1{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: end;
+}
+.copyrights{
+    background-color: #149b4c;
+    color: #fff;
+    padding: 20px;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+/*footer section close*/
+/*-----------------about page start----------------------*/
+.header-page{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(images/banner.jpg);
+     background-repeat: no-repeat;
+     background-size: cover;
+     padding: 40px;
+     background-attachment: fixed;
+     background-position: center;
+     max-width: 100%;
+}
+.banner-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 150px;
+    padding-bottom: 50px;
+    margin: 100px 0;
+}
+.banner-page{
+    color: #fff;
+    font-family: poppins;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.bannerline11{
+    width: 4px;
+    background-color: #fff;
+    height: 30px;
+    align-self: center; 
+}
+.banner-box h2{
+    font-family: poppins;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149B4C;
+    margin-top: 5px;
+}
+/*Our Journey section start*/
+.Our-Journey{
+    margin: 60px 0;
+}
+.our-journey-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.bannerline12{
+    width: 6px;
+    background-color: #149B4C;
+    height: 40px;
+    align-self: center;
+}
+.our-journey-box h2{
+    font-family: poppins;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+.our-journey-box h2 span{
+    font-family: poppins;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149B4C;
+}
+.Our-Journey small{
+    font-family: poppins;
+    font-size: .875em;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    display: block;
+    margin: auto;
+}
+.Our-Journey p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    padding-top: 60px;
+}
+.bannerline13{
+    max-width: 100px;
+    background-color: #149B4C;
+    height: 2px;
+    margin: auto;
+    display: block;
+}
+.our-journey-box1{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+}
+.our-journey-box1>div{
+    flex-flow: 1;
+    flex-basis: 500px;
+}
+.our-journey-box3{
+    background-image: url(images/leaves-bg.png);
+    max-height: 100vh;
+    max-width: 100%;
+}
+.our-journey-box1 h2{
+    font-family: poppins;
+    font-size: 1.25rem;
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149B4C;
+}
+.our-journey-box1 li{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    padding-top: 10px;
+}
+/*Our Journey section close*/
+/*Our Volunteers section start*/
+.Our-Volunteers-page{
+    margin-bottom: 60px;
+}
+.Our-Volunteers-page p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+/*Our Volunteers section close*/
+/*Others section start*/
+.our-journey-box-1{
+    display: flex;
+    gap: 10px;
+}
+.our-journey-box-1 h2 span{
+   font-family: poppins;
+    font-size: calc(1.125rem + .7vw);
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149B4C;
+}
+.Others-box{
+    margin-bottom: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.our-journey-box-1 h2{
+    font-family: poppins;
+    font-size: calc(1.125rem + .7vw);
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+.Others-box1 p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    padding-top: 10px;
+    max-width: 650px;
+}
+.Others-box1 button{
+    color: #fff;
+    background: #149B4C;
+    padding: 10px 15px;
+    border: 2px solid #149B4C;
+    border-radius: 10px;
+    margin-top: 20px;
+    max-width: 250px;
+    max-height: 50px;
+}
+.Others-box1 button:hover{
+    background-color: #fff;
+    color: #149B4C;
+    border: 2px solid #149B4C;
+}
+.Others-box1 button a{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+.Others-box1 button a:hover{
+    color: #149B4C;
+}
+.about-icon{
+    padding: 20px;
+    background-color: #149B4C;
+    color: #fff;
+    max-width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+.about-icon i{
+    font-size: 20px;
+    text-align: center;
+}
+.Others-box3{
+    display: flex;
+    gap: 10px;                        
+}
+.Others-box3 h5{
+    font-family: poppins;
+    font-size: 1.25rem;
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149b4c;
+}
+.Others-box3 p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    max-width: 500px;
+}
+.Others-box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 60px;
+}
+.Others-box2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+/*Others section close*/
+/*-----------------about page close----------------------*/
+/*-----------------project page start---------------------*/
+.project-page{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(images/banner.jpg);
+     background-repeat: no-repeat;
+     background-size: cover;
+     padding: 40px;
+     background-attachment: fixed;
+     background-position: center;
+     max-width: 100%;
+}
+.project-page h2{
+    font-family: poppins;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 300px;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #fff;
+    padding-bottom: 120px;
+}
+/*Campaign section start*/
+.Campaign{
+    background-image: url(images/leaf-bg-1.png);
+    max-width: 100%;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.Campaign-box{
+     margin-top: 60px;
+     position: relative;
+}
+.Campaign-box div{
+    position: absolute;
+    color: #149b4c;
+    opacity: 0.2;
+    font-size: 5rem;
+    font-weight: bolder;
+    top: -40px;
+    z-index: -1;
+}
+.Campaign-box h2{
+    position: relative;
+    
+}
+.Campaign-box h2 a{
+    font-family: poppins;
+    font-size: 34px;
+    font-weight: 500;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    text-align: left;
+    padding-left: 34px;
+    text-decoration: none;
+}
+.Campaign-boxx{
+    display: flex;
+    gap: 20px;
+    margin-top: 60px;
+}
+.Campaign-boxx img{
+    width: 400px;
+    display: block;
+    border-radius: 20px;
+}
+.campaign-box2 p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    max-width: 800px;
+}
+.campaign-box2 h5{
+    font-family: poppins;
+    font-size: 1.25rem;
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149b4c;
+}
+.campaign-box2 li{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 200;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    max-width: 800px;
+    list-style-type: none;
+}
+/*--*/
+.campaign-boxx1{
+    position: relative;
+    margin: 60px 0;
+}
+.Campaign-box-1{
+    margin-top: 20px;
+   display: flex;
+   justify-content: right;
+}
+.Campaign-box-1 div{
+    position: absolute;
+    color: #149b4c;
+    opacity: 0.2;
+    font-size: 5rem;
+    font-weight: bolder;
+    top: -40px;
+    z-index: -1;
+}
+.Campaign-box div{
+    position: absolute;
+    color: #149b4c;
+    opacity: 0.2;
+    font-size: 5rem;
+    font-weight: bolder;
+    top: -40px;
+    z-index: -1;
+}
+.Campaign-box-1 h2{
+    position: relative;
+    text-align: right;
+    
+}
+.Campaign-box-1 h2 a{
+    font-family: poppins;
+    font-size: 34px;
+    font-weight: 500;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    text-align: right;
+    padding-right: 34px;
+    text-decoration: none;
+}
+.Campaign-box4 img{
+    width: 400px;
+    display: block;
+    border-radius: 20px;
+}
+.Campaign-box4{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.Campaign-box4 p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: right;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    max-width: 800px;
+    display: block;
+    margin-left: auto;
+}
+.Campaign-box4 h5{
+    font-family: poppins;
+    font-size: 1.25rem;
+    font-weight: 500;
+    text-align: right;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149b4c;
+}
+.Campaign-box4 li{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 200;
+    text-align: right;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    max-width: 800px;
+    list-style-type: none;
+    display: block;
+    margin-left: auto;
+}
+/*--*/
+/*Campaign section close*/
+/*-----------------project page close---------------------*/
+/*-----------------gallery page start---------------------*/
+/*gallery main section start*/
+.g-box{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.g-box img{
+    width: 410px;
+    display: block;
+    border-radius: 10px;
+    height: 100%;
+}
+.g-box img:hover{
+    color: #149B4C;
+}
+.text {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.effect:hover .overlay {
+  opacity: 1;
+  background-color: rgba(20, 155, 76, 0.507);
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+  background-color: #149B4C;
+}
+.effect {
+  position: relative;
+  border-radius: 10px;
+}
+
+/*gallery main section close*/
+/*-----------------gallery page close---------------------*/
+/*-----------------contact page start---------------------*/
+.cont-box{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 60px 0;
+}
+.cont-box h2{
+    font-family: poppins;
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149B4C;
+}
+.our-journey-box h2{
+    font-family: poppins;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+form input{
+    border: none;
+    border-bottom: 1px solid #222;
+    font-weight: 300;
+    padding: 10px;
+    flex-basis: 30%;
+    flex-grow: 1;
+    min-width: 150px;
+    margin-right: 20px;
+    font-size: 1rem;
+}
+form input:hover{
+    border: 2px solid #149B4C;
+}
+.myinput{
+    margin-top: 20px;
+}
+form button{
+    color: #fff;
+    background: #149B4C;
+    padding: 10px 15px;
+    border: 2px solid #149B4C;
+    border-radius: 10px;
+    margin-top: 20px;
+    max-width: 250px;
+    max-height: 50px;
+}
+form button:hover{
+    background-color: #fff;
+    color: #149B4C;
+    border: 2px solid #149B4C;
+}
+form button a{
+    color: #fff;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+}
+form button a:hover{
+    color: #149B4C;
+}
+.my-box3{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.my-box2{
+    margin-top: 60px;
+}
+.my-box3 p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    max-width: 270px;
+    padding-top: 20px;
+}
+.my-box3 i{
+    color: #fff;
+    font-size: 14px;
+}
+.my-box3 div{
+    padding: 6px 7px;
+    border-radius: 50%;
+    background-color: #149B4C;
+}
+/*-----------------contact page close---------------------*/
+/*-----------------Events page start----------------------*/
+/*event section start*/
+.event-1{
+    padding: 20px;
+    border: 2px solid #149B4C;
+    border-radius: 20px;
+    max-width: fit-content;
+    display: block;
+    margin: auto;
+}
+.event-boxx-1{
+      margin: 60px 0px;
+}
+.event-boxx-1 p{
+    font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    padding: 10px 0;
+}
+.event-box-1 img{
+    max-width: 500px;
+    border-radius: 20px;
+}
+.event-box-1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.event-icons-1{
+    display: flex;
+    gap: 10px;
+}
+.event-box-1 h5{
+    font-family: poppins;
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #149B4C;
+    padding-top: 20px;
+}
+.event-box-1 p{
+     font-family: poppins;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+    max-width: 690px;
+}
+.event-icons-1 p{
+    font-family: poppins;
+    font-size: 12px;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #000;
+}
+.event-icons-1 i{
+    color: #149B4C;
+}
+.event-icons-1{
+  padding-top: 10px;
+}
+.boxx23{
+    margin: 20px 0;
+}
+.event-box-1 hr{
+    color: #149B4C;
+}
+/*event section close*/
+/*Stories section start*/
+.Stories{
+    margin-top: 60px;
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(images/ngo-bg.jpg);
+     background-repeat: no-repeat;
+     background-size: cover;
+     padding: 40px;
+     background-attachment: fixed;
+     background-position: center;
+     max-width: 100%;
+     margin-bottom: 40px;
+}
+.storyy h2{
+    color: #333;
+}
+.storry-box2{
+    padding: 30px;
+    background-color: #149B4C;
+    color: #fff;
+    border-radius: 20px;
+    max-width: 410px;
+}
+.storry-boxx{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+.storry-box2 h5{
+     font-family: poppins;
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #fff;
+}
+.storry-box2 p{
+    font-family: poppins;
+    font-size: 14px;
+    font-weight: 400;
+    text-align: left;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #fff;
+}
+/*Stories section close*/
+/*-----------------Events page close----------------------*/
+
+
+/*media section start*/
+@media screen and (max-width: 1100px) {
+    .donation1 button{
+        margin-left: 0px;
+    }
+}
+@media screen and (max-width: 1000px) {
+    h1{
+       font-size: 25px;
+       margin-top: 20px;
+    }
+    .footer{
+        flex-direction: column;
+    }
+    .formbox input{
+        display: block;
+        max-width: 100%;
+    }
+    .formbox{
+        flex-wrap: nowrap;
+        max-width: 100%;
+    }
+    .formbox button{
+        font-size: 13px;
+        padding: 6px;
+        display: block;
+        max-width: 100%;
+    }
+    .header p{
+        padding-bottom: 20px;
+    }
+    .mainbox{
+        display: none;
+    }
+    .aboutboxx{
+        margin-top: 40px;
+    }
+    .Campaign-boxx img{
+        max-width: 100%;
+        display: block;
+    }
+    .Campaign-box4 img{
+        max-width: 100%;
+        display: block;
+    }
+    .g-box img{
+        display: block;
+        max-width: 100%;
+    }
+}
+@media screen and (max-width: 400px) {
+   .line1{
+         margin-top: 5px;
+   }
+   .footer{
+   gap: 10px;
+   }
+   .Campaign-boxx{
+        flex-wrap: wrap;
+   }
+   .Campaign-box4{
+    flex-wrap: wrap;
+   }
+   .form input{
+    display: block;
+    max-width: 100%;
+   }
+}
+/*media section close*/
